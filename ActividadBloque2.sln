@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mostrador", "Mostrador\Mostrador.csproj", "{4731EEF9-6E7F-4038-A893-DEDB062FA6BD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Alquileres", "Alquileres\Alquileres.csproj", "{BB242CC7-93CD-4C73-A2DF-B49378839236}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Alquileres.Pruebas", "Alquileres.Pruebas\Alquileres.Pruebas.csproj", "{BEA40E42-4C24-41CB-B6C3-CFBC88FA3450}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4731EEF9-6E7F-4038-A893-DEDB062FA6BD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4731EEF9-6E7F-4038-A893-DEDB062FA6BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4731EEF9-6E7F-4038-A893-DEDB062FA6BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4731EEF9-6E7F-4038-A893-DEDB062FA6BD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BB242CC7-93CD-4C73-A2DF-B49378839236}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB242CC7-93CD-4C73-A2DF-B49378839236}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB242CC7-93CD-4C73-A2DF-B49378839236}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB242CC7-93CD-4C73-A2DF-B49378839236}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BEA40E42-4C24-41CB-B6C3-CFBC88FA3450}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BEA40E42-4C24-41CB-B6C3-CFBC88FA3450}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BEA40E42-4C24-41CB-B6C3-CFBC88FA3450}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BEA40E42-4C24-41CB-B6C3-CFBC88FA3450}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
