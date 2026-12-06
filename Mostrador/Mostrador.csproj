@@ -8,4 +8,8 @@
         <RootNamespace>ActividadBloque2</RootNamespace>
     </PropertyGroup>
 
+    <ItemGroup>
+      <ProjectReference Include="..\Alquileres\Alquileres.csproj" />
+    </ItemGroup>
+
 </Project>

@@ -70,7 +70,7 @@ public class Recurso
     /// <summary>Devuelve los datos comunes del recurso para el catálogo</summary>
     public override string ToString()
     {
-        string estado = Disponible ? "disponible" : "alquilado";
+        string estado = Disponible ? "Disponible" : "Alquilado";
         return $"{Codigo} · {Nombre} · {PrecioDia:C}/día · {estado}";
     }
     
