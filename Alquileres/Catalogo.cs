@@ -14,11 +14,11 @@ public class Catalogo
         _recursos.Add(recurso);
     }
 
-    public bool IntentaBuscar(string? codigo, out Recurso? recurso)
+    public bool TryBuscar(string? codigo, out Recurso? recurso)
     {
         foreach (Recurso actual in _recursos)
         {
-            if (string.Equals(actual.Codigo, codigo, StringComparison.OrdinalIgnoreCase))
+            if (actual.CoincideCodigo(codigo))
             {
                 recurso = actual;
                 return true;

@@ -100,4 +100,10 @@ public class Recurso
 
         Disponible = true;
     }
+    
+    /// <summary>Comprueba si el código coincide sin distinguir mayúsculas.</summary>
+    internal bool CoincideCodigo(string? codigo)
+    {
+        return string.Equals(Codigo, codigo, StringComparison.OrdinalIgnoreCase);
+    }
 }

@@ -50,7 +50,6 @@ class Program
                 case "5":
                     MostrarResumen(catalogo);
                     break;
-                    // TODO: conectar las operaciones con sus metodos.
                 
                 case "0":
                     Console.WriteLine("Hasta pronto!");
@@ -61,7 +60,6 @@ class Program
                     break;
             }
         }
-        MostrarCatalogo(catalogo);
     }
 
     private static Catalogo CrearCatalogoInicial()
@@ -141,7 +139,7 @@ class Program
         if (codigo == null)
             return false;
 
-        if (!catalogo.IntentaBuscar(codigo.Trim(), out Recurso? recurso) || recurso == null)
+        if (!catalogo.TryBuscar(codigo.Trim(), out Recurso? recurso) || recurso == null)
         {
             Console.WriteLine("No se encontró ningún vehículo con ese código");
             return true;
@@ -186,7 +184,7 @@ class Program
             return false;
         }
 
-        if (!catalogo.IntentaBuscar(codigo.Trim(), out Recurso? recurso) || recurso is null)
+        if (!catalogo.TryBuscar(codigo.Trim(), out Recurso? recurso) || recurso is null)
         {
             Console.WriteLine("No se encontró ningún vehículo con ese código.");
             return true;
