@@ -6,4 +6,16 @@
         <Nullable>enable</Nullable>
     </PropertyGroup>
 
+    <ItemGroup>
+      <Compile Remove="Pruebas\**" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <EmbeddedResource Remove="Pruebas\**" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Remove="Pruebas\**" />
+    </ItemGroup>
+
 </Project>
